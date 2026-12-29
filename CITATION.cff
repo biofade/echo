@@ -5,13 +5,14 @@ type: software
 version: 1.0.0
 date-released: 2026-12-29
 license: MIT
+doi: "10.5281/zenodo.25751763"
 authors:
   - family-names: "Yu"
     given-names: "Le"
     email: "biofader@sjtu.edu.cn"
     affiliation: "Shanghai Jiao Tong University School of Medicine, Pudong Campus, 100 Tianxiong Road, Pudong New Area, Shanghai 201318, China"
-repository-code: "[ZENODO_DOI_TBD]"
-url: "[ZENODO_DOI_TBD]"
+repository-code: "https://github.com/biofade/echo"
+url: "https://github.com/biofade/echo"
 abstract: >-
   Frozen-core, label-free, CPU-only structure-based developability scorer for
   antibody Fvs and VHH nanobodies. ECHO v6.3 combines a seven-phase stick model
@@ -29,4 +30,4 @@ references:
   - type: software
     title: "ECHO v6.3 archival deposit"
     version: 1.0.0
-    notes: "Corresponding author: Le Yu, biofader@sjtu.edu.cn. Replace [ZENODO_DOI_TBD] and [REPOSITORY_URL_TBD] after DOI minting/upload."
+    notes: "Corresponding author: Le Yu, biofader@sjtu.edu.cn. Zenodo DOI: 10.5281/zenodo.25751763; repository: https://github.com/biofade/echo."

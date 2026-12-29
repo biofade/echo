@@ -4,13 +4,13 @@
 
 - **Frozen core:** `echo/echo63_core.py` — SHA-256 `fd535e9b2fc3242667977010da0d9f5d15940c3eca87b558843ed1e8e23ea9a6` (asserted at core load and in the smoke test).
 - **Release version:** v1.0 · 2026-12-29 · code MIT; processed data & structures CC-BY-4.0.
-- **Archival deposit / DOI:** [ZENODO_DOI_TBD] — replace this single placeholder after Zenodo mints the DOI.
-- **Full data, 41-table master workbook, Source Data and numbers ledger:** see the Zenodo deposit [ZENODO_DOI_TBD] and the NC submission pack.
+- **Archival deposit / DOI:** [10.5281/zenodo.25751763](https://doi.org/10.5281/zenodo.25751763) — published Zenodo record (v1.0, 2026-12-29).
+- **Full data, 41-table master workbook, Source Data and numbers ledger:** see the Zenodo deposit [10.5281/zenodo.25751763](https://doi.org/10.5281/zenodo.25751763) and the NC submission pack.
 
 ## 1-minute quickstart (no install beyond 5 small CPU packages)
 
 ```bash
-git clone <this-repo> && cd ECHO_GITHUB_REPO_v1.0
+git clone https://github.com/biofade/echo.git && cd echo
 python -m pip install -r requirements.txt        # numpy, scipy, pandas, psutil, gemmi; CPU only
 python examples/run_smoke_test.py                 # asserts core SHA + bit-exact scores on 2 examples (~2 s)
 python echo_score.py --pdb examples/abituzumab_fv.pdb --buffer PBS_74
@@ -81,7 +81,7 @@ See `REPRODUCE.md` for the master map to every main figure panel, Table 1 cell a
 
 ## Citation
 
-If you use ECHO v6.3, please cite: **Le Yu (2026), ECHO v6.3: frozen surface-crowding developability scorer for antibodies and nanobodies, Zenodo, `[ZENODO_DOI_TBD]`**, this repository, and the associated manuscript. `CITATION.cff` provides structured metadata for GitHub's "Cite this repository" button.
+If you use ECHO v6.3, please cite: **Le Yu (2026), ECHO v6.3: frozen surface-crowding developability scorer for antibodies and nanobodies, Zenodo, `10.5281/zenodo.25751763`**, this repository, and the associated manuscript. `CITATION.cff` provides structured metadata for GitHub's "Cite this repository" button; the archived deposit is delivered as 19 ZIP chunks (see `README_CHUNKED_UPLOAD.md` inside the record).
 
 ## Author & contact
 
