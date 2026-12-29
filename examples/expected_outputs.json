@@ -1,0 +1,110 @@
+{
+  "schema": "echo_v63.release.example_expected_outputs.v1",
+  "generated_utc": "2026-12-29T10:56:56Z",
+  "core_sha256": "fd535e9b2fc3242667977010da0d9f5d15940c3eca87b558843ed1e8e23ea9a6",
+  "description": "Reference ECHO v6.3 natural-prior-standardised scores for the two bundled examples. Generated with the packaged CLI and independently checked against the frozen source benchmark tables (max abs diff <= 1e-12).",
+  "reference_sources": {
+    "abituzumab_fv.pdb": "results/echo_v63/phase2_jain137_v63.csv (PBS74_nat_HH_* natural-prior columns)",
+    "vhh_idx00.pdb": "results/echo_v63_final/task4_vhh_scores.csv (ACSINS_LOW_*_nat columns)"
+  },
+  "examples": {
+    "abituzumab_fv.pdb": {
+      "buffer": "PBS_74",
+      "pdb_sha256": "beb767dc59446002ba4ca5451205046b61ea445372c964999a1608dda5fc2e44",
+      "n_res": 225,
+      "n_cdr_res": 57,
+      "whole": {
+        "R_LSE_A": 0.3799923522466859,
+        "R_anion": 0.3305793767667369,
+        "R_hyd": 0.2819241106629626,
+        "R_self": 0.5124450223930374,
+        "H_NO_A": 2.6978887990321843,
+        "P_fail_A": 0.9326524530380738,
+        "R_LSE_B": 0.517418035257408,
+        "R_LSE_C": 0.1775003633155008
+      },
+      "cdr": {
+        "R_LSE_A": 0.8530629658732243,
+        "R_anion": 0.4544244822989086,
+        "R_hyd": 0.9514502576805814,
+        "R_self": 1.0563112273836368,
+        "H_NO_A": 3.5786929549787634,
+        "P_fail_A": 0.9720878431308004,
+        "R_LSE_B": 1.0539503362322524,
+        "R_LSE_C": 0.4947741504487937
+      },
+      "reference": {
+        "whole": {
+          "R_LSE_A": 0.3799923522466859,
+          "R_anion": 0.3305793767667369,
+          "R_hyd": 0.2819241106629626,
+          "R_self": 0.5124450223930374,
+          "H_NO_A": 2.6978887990321843,
+          "P_fail_A": 0.9326524530380738,
+          "R_LSE_B": 0.517418035257408,
+          "R_LSE_C": 0.1775003633155008
+        },
+        "cdr": {
+          "R_LSE_A": 0.8530629658732243,
+          "R_anion": 0.4544244822989086,
+          "R_hyd": 0.9514502576805814,
+          "R_self": 1.0563112273836368,
+          "H_NO_A": 3.5786929549787634,
+          "P_fail_A": 0.9720878431308004,
+          "R_LSE_B": 1.0539503362322524,
+          "R_LSE_C": 0.4947741504487937
+        }
+      },
+      "max_abs_diff_vs_frozen_source": 0.0
+    },
+    "vhh_idx00.pdb": {
+      "buffer": "ACSINS_LOW",
+      "pdb_sha256": "c81c558091988f76aaaa7a696729f01d721452be80213ded5eb4954cdf5caa72",
+      "n_res": 121,
+      "n_cdr_res": 36,
+      "whole": {
+        "R_LSE_A": 0.8580199350586555,
+        "R_anion": 0.5525810575371529,
+        "R_hyd": 0.8558956026892902,
+        "R_self": 1.0933466802187104,
+        "H_NO_A": 3.599476727718001,
+        "P_fail_A": 0.9726619760646499,
+        "R_LSE_B": 0.7671370181729369,
+        "R_LSE_C": 0.7079423348855314
+      },
+      "cdr": {
+        "R_LSE_A": 1.488474348909229,
+        "R_anion": 0.11989890903518426,
+        "R_hyd": 1.9344334407544241,
+        "R_self": 1.65698702094013,
+        "H_NO_A": 4.6558382545798125,
+        "P_fail_A": 0.990494058497743,
+        "R_LSE_B": 1.264527859578153,
+        "R_LSE_C": 1.1797619591640005
+      },
+      "reference": {
+        "whole": {
+          "R_LSE_A": 0.8580199350586553,
+          "R_anion": 0.5525810575371529,
+          "R_hyd": 0.8558956026892902,
+          "R_self": 1.0933466802187104,
+          "H_NO_A": 3.599476727718001,
+          "P_fail_A": 0.9726619760646499,
+          "R_LSE_B": 0.7671370181729369,
+          "R_LSE_C": 0.7079423348855312
+        },
+        "cdr": {
+          "R_LSE_A": 1.488474348909229,
+          "R_anion": 0.11989890903518426,
+          "R_hyd": 1.9344334407544241,
+          "R_self": 1.65698702094013,
+          "H_NO_A": 4.6558382545798125,
+          "P_fail_A": 0.990494058497743,
+          "R_LSE_B": 1.264527859578153,
+          "R_LSE_C": 1.179761959164
+        }
+      },
+      "max_abs_diff_vs_frozen_source": 4.440892098500626e-16
+    }
+  }
+}

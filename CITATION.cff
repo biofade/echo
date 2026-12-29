@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use ECHO v6.3, please cite this repository and the associated manuscript/Zenodo DOI."
+title: "ECHO v6.3: frozen surface-crowding developability scorer for antibodies and nanobodies"
+type: software
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+authors:
+  - family-names: "Yu"
+    given-names: "Le"
+    email: "biofader@sjtu.edu.cn"
+    affiliation: "Shanghai Jiao Tong University School of Medicine, Pudong Campus, 100 Tianxiong Road, Pudong New Area, Shanghai 201318, China"
+repository-code: "[ZENODO_DOI_TBD]"
+url: "[ZENODO_DOI_TBD]"
+abstract: >-
+  Frozen-core, label-free, CPU-only structure-based developability scorer for
+  antibody Fvs and VHH nanobodies. ECHO v6.3 combines a seven-phase stick model
+  of surface crowding with a natural-domain calibration prior and reports whole-Fv
+  and CDR risk scores. Released with clean-room smoke tests, 41-table master
+  workbook, Source Data and a manuscript numbers ledger.
+keywords:
+  - antibody developability
+  - nanobody
+  - surface crowding
+  - freezing
+  - reproducibility
+  - ECHO v6.3
+references:
+  - type: software
+    title: "ECHO v6.3 archival deposit"
+    version: 1.0.0
+    notes: "Corresponding author: Le Yu, biofader@sjtu.edu.cn. Replace [ZENODO_DOI_TBD] and [REPOSITORY_URL_TBD] after DOI minting/upload."
